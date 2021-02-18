@@ -1,7 +1,9 @@
 # Infrastruktur
 
 * Oberoende av molnleverantör så långt som möjligt
-* Använd Docker som bas för implementation
+* Använd Docker som bas för implementation.
 * Pipeline med Azure DevOps
 * Miljöer i molnet: dev, test, prod
 
+Kommande steg
+* Testa med att köra Spring Cloud mot specifik molnleverantör (Azure i första hand)
