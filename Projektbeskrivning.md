@@ -10,7 +10,7 @@ Detta är ett LevelUp projekt som går ut på att skapa en sökmotor för noter.
 
 Projektet skall också byggas på ett modernt sätt med
 
-* Java och Spring?
+* Java och Spring
 * Kod och projektadmin i GitHub
 * Pipelines
 * Olika miljöer för dev, test, prod etc.
