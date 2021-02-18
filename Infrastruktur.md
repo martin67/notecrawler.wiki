@@ -1,7 +1,7 @@
 # Infrastruktur
 
 * Oberoende av molnleverantör så långt som möjligt
-* Använd Docker som bas för implementation.
+* Använd Docker som bas för implementation. Tre stycken containrar (Java, MySQL & Solr)
 * Pipeline med Azure DevOps
 * Miljöer i molnet: dev, test, prod
 
