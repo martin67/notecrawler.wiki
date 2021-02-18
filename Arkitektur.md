@@ -1,6 +1,6 @@
 # Arkitektur
 
-* Java och Spring Boot
+* Java 11 och Spring Boot
 * Solr som sökmotor
 * MySQL som databas
 
